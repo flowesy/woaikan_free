@@ -12,7 +12,7 @@
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B.svg?logo=flutter&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84.svg?logo=android&logoColor=white)
 
-[功能](#一它能做什么) · [快速开始](#二快速开始) · [必须改三处](#三开始前必须改三处) · [项目结构](#四项目结构) · [技术栈](#五技术栈) · [文档](#八文档)
+[功能](#一它能做什么) · [快速开始](#二快速开始) · [必须改三处](#三开始前必须改三处) · [项目结构](#四项目结构) · [技术栈](#五技术栈) · [文档](#七文档)
 
 </div>
 
@@ -193,16 +193,7 @@ tool/                      代码生成脚本
 
 ---
 
-## 七、需要知道的限制
-
-- 登录态用 `shared_preferences` 明文存储，属开发期方案；正式上线前应换安全存储（如 `flutter_secure_storage`）。
-- 验证码不会自动填入；相册权限强制；正文图片不裁剪，只有头像允许 1:1 裁剪。
-- 「我的」页头像点击暂无响应，账号资料入口在设置页。
-- 版本号以 `pubspec.yaml` 为准，打包由脚本维护，不要单独手改某一处。
-
----
-
-## 八、文档
+## 七、文档
 
 | 文档 | 讲什么 |
 |---|---|
@@ -216,7 +207,7 @@ tool/                      代码生成脚本
 
 ---
 
-## 九、许可
+## 八、许可
 
 [MIT License](LICENSE) © 2026 我爱看
 
