@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider 只开放 files/update/ 这一个子目录。
+     Dart 侧下载路径是 getApplicationSupportDirectory()/update，
+     在 Android 上就是 context.filesDir/update，对应 <files-path>。 -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="update" path="update/" />
+</paths>

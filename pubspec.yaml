@@ -1,0 +1,66 @@
+name: woaikan
+description: "我爱看 - 社区原生 App（Android）"
+publish_to: 'none'
+
+# 版本号规则：`+` 后面是构建号基数，**填 versionName 去掉小数点后的数字**。
+#   1.2.5 → +125 → 实际 versionCode 2125（arm64-v8a 的 ABI 偏移 2000 + 125）
+#   1.0.0 → +100 → 实际 versionCode 2100
+# 为什么这样定：文件名 aikan-1.2.5-2125.apk 里的两个数字必须一一对应，
+# 手工算 ABI 那 2000 迟早会算错。build_apk.sh 打包后会从 APK 里读真实值，
+# 不依赖这里推算（这个基数只保证 versionCode 单调递增）。
+version: 1.6.7+167
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 中文语言包：Material 组件的默认文案（对话框按钮、日期选择器等）需要它
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # 网络请求。只需要最基础的能力，不引 dio。
+  http: ^1.2.2
+  # 登录态持久化（token + 用户资料）。
+  # 当前是明文存储，开发期方案；上线前应换 flutter_secure_storage。
+  shared_preferences: ^2.3.0
+  photo_manager: ^3.12.0
+  file_picker: ^13.3.3
+  path_provider: ^2.1.6
+  crypto: ^3.0.8
+  video_player: ^2.14.1
+  just_audio: ^0.10.6
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  web_socket_channel: ^3.0.1
+  # 首页横幅的「外链」跳转：交给系统浏览器打开，App 内不做 WebView。
+  # 只用一个函数，引它比引 webview_flutter 省得多（后者要把整套内核加进来）。
+  url_launcher: ^6.3.1
+  # 头像裁剪的 JPEG 编码：dart:ui 只会编 PNG，1024x1024 的照片 PNG 仍有 1-2MB，
+  # JPEG 90 是 100-300KB。选纯 Dart 的 image 包（无平台代码）而不是
+  # flutter_image_compress（要带原生插件）。
+  image: ^4.3.0
+  # 分享海报右下角的二维码：只取纯 Dart 的模块矩阵，形状自己画。
+  # 2026-11-25 从 qr_flutter 换成 qr：qr_flutter 的定位眼只支持「直角」与
+  # 「正圆」两种，做不出圆角方形，而圆点/圆眼会让识别率掉一截（详见 poster_qr.dart）。
+  qr: ^3.0.3
+  app_links: ^7.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # QQ 企鹅图标：从 `示例素材UI/qq-icon-compare.png` 的 A 方案裁出，
+  # 圆外已做透明，2.0x / 3.0x 是给高密度屏用的同一张图。
+  assets:
+    - assets/icons/
+    # 开屏用的 App 图标：从 UI方案/App图标/icon.png 拷过来（UI方案/ 是只读资产，
+    # 运行时不能直接引用）。换图标就换这个同名文件，开屏自动跟着变。
+    - assets/branding/
+    # 私信提示音：只放真正要用到的这一个，素材库在 UI方案/App提示音/
+    # （见那里的 索引.md）。换声音换同名文件即可，不用改代码。
+    - assets/sounds/

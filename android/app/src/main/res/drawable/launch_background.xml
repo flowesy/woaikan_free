@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 冷启动窗口背景：纯色 #FAFAFA，与 Flutter 开屏（lib/app/boot_splash.dart）同色。
+     2026-11-23 之前是纯白，加了开屏之后必须跟着改，否则会先白一下再出图标。
+     图标与 slogan 画在 Flutter 层，这里不放位图。 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash_bg" />
+</layer-list>

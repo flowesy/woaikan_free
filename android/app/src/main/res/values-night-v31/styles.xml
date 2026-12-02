@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 深色系统 + Android 12+ 的组合：不加这个文件，系统会回落到默认底色，
+     在深色模式下出现「黑一下 → 开屏」。内容与 values-v31 一致。 -->
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/splash_bg</item>
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+</resources>

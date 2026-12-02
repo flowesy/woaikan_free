@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 8.0+ 的自适应图标：前景是完整图形缩到安全区，背景是同一张图的模糊放大版。
+     低版本系统没有这个目录，会自动用 mipmap-*/ic_launcher.png。 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@mipmap/ic_launcher_bg" />
+    <foreground android:drawable="@mipmap/ic_launcher_fg" />
+</adaptive-icon>

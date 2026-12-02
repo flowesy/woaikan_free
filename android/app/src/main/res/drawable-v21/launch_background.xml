@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 同 drawable/launch_background.xml：与 Flutter 开屏同色 #FAFAFA。
+     原先用 ?android:colorBackground，深色系统下会变黑，与白色开屏断层。 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash_bg" />
+</layer-list>

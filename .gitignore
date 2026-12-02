@@ -1,0 +1,75 @@
+# ============================================================
+# 我爱看 Android 客户端 · Git 忽略清单
+#
+# 目标：仓库里只有「源码 + 配置 + 文档」，没有构建产物、没有签名密钥。
+#
+# 注意：pubspec.lock 要提交。应用项目靠它锁定依赖版本，
+#       团队内 flutter pub get 才会拿到同一套包。
+# ============================================================
+
+# ---------- 签名密钥（最高优先级，绝不入库）----------
+# key.properties 含 storePassword / keyPassword / keyAlias / storeFile，
+# keystore 是唯一能签出正式包的密钥。丢了这个仓库还能重建，
+# 丢了 keystore 就无法发布与旧版同签名的更新。
+android/key.properties
+android/app/keystore/
+*.jks
+*.keystore
+
+# ---------- 构建产物与缓存 ----------
+/build/
+/dist/
+/android/.gradle/
+/android/.kotlin/
+/android/build/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+.cxx/
+local.properties
+# 手动放进项目的安装包（正式产物在 /dist/，已忽略）
+*.apk
+*.aab
+
+# ---------- Flutter / Dart ----------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/doc/api/
+/coverage/
+# golden 测试失败时生成的对比图（masterImage / testImage / diff），
+# 每次失败都重写一遍，没有版本价值，不进仓。
+/test/failures/
+app.*.symbols
+app.*.map.json
+.widget_preview/
+
+# ---------- IDE 与编辑器 ----------
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.history/
+.atom/
+.sw
+
+# ---------- 环境与密钥文件（任意层级）----------
+# 客户端本身不需要 .env，但将来若加，不应被误提交
+.env
+.env.*
+!.env.example
+server/.env
+
+# ---------- 系统与杂项 ----------
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+migrate_working_dir/
+.swiftpm/

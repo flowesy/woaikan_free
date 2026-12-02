@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 冷启动窗口底色。必须与 Flutter 开屏（lib/app/boot_splash.dart 的
+         Color(0xFFFAFAFA)）一致，否则 Flutter 首帧接上时能看到一次换色。 -->
+    <color name="splash_bg">#FFFAFAFA</color>
+</resources>

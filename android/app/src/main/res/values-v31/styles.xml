@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ 系统强制加的一层启动画面（窗口级，位于 Flutter 之前）。
+     不配这段的话，系统会用它自己的默认底色（跟随系统亮暗），
+     在深色系统上就会出现「黑一下 → 白一下 → 开屏」。
+     这里只统一底色；图标交给系统默认（就是应用图标），与 Flutter 开屏同一个图，
+     视觉上连着。 -->
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/splash_bg</item>
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+</resources>

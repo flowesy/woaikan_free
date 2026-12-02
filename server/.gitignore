@@ -1,0 +1,10 @@
+# 运行时文件
+.env
+*.log
+
+# 数据目录
+data/
+
+# 可执行文件（从 Releases 下载，不进仓库）
+aikan-api
+*.exe
