@@ -13,7 +13,8 @@
         <domain includeSubdomains="true">10.0.2.2</domain>
         <domain includeSubdomains="true">localhost</domain>
         <domain includeSubdomains="true">127.0.0.1</domain>
-        <!-- 局域网真机联调：本机 WLAN 地址，换机器时改这一行 -->
-        <domain includeSubdomains="true">10.35.217.39</domain>
+        <!-- 局域网真机联调：把下面这行改成你自己的电脑 WLAN 地址 -->
+        <!-- <domain includeSubdomains="true">192.168.1.10</domain> -->
+    
     </domain-config>
 </network-security-config>
