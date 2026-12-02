@@ -54,7 +54,19 @@
 
 ## 二、快速开始
 
-**环境要求**：Flutter 3（Dart `^3.13.7`）、Android SDK build-tools 36、JDK 21。
+**不想编译？** 直接装安卓体验包，打开就能看到完整功能：
+
+<div align="center">
+
+[![下载体验包](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%AE%89%E5%8D%93%E4%BD%93%E9%AA%8C%E5%8C%85-blue?style=for-the-badge)](https://m.qxzhi.com)
+
+<sub>体验包连的是官方服务器，仅用于看效果。要部署自己的，走下面的编译流程。<br>链接失效可进群 814118166 获取。</sub>
+
+</div>
+
+---
+
+**自己编译**：环境要求 Flutter 3（Dart `^3.13.7`）、Android SDK build-tools 36、JDK 21。
 
 > 首次构建前请先完成[第三节](#三开始前必须改三处)的三项配置，否则构建会直接失败。
 
