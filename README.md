@@ -20,6 +20,12 @@
 
 ## 一、它能做什么
 
+<div align="center">
+  <img src="docs/images/screens/02-home.jpg" width="196" alt="首页推荐瀑布流">
+  <img src="docs/images/screens/04-video.jpg" width="196" alt="沉浸式视频">
+  <img src="docs/images/screens/03-circles.jpg" width="196" alt="圈子列表">
+</div>
+
 ### 内容：两种形态，一套体验
 
 - **图文瀑布流**——首页推荐与五个分组（精选图集 / 技术专区 / 生活杂谈 / 官方发布 / 其他），双列自适应；没有配图的帖子会排成一张「文字卡」，标题本身就是内容。
@@ -33,15 +39,27 @@
 - **互动通知**——评论、回复、被 @、被关注，统一收进消息页；底栏红点提醒未读。
 - **私信**——WebSocket 实时收发，带 ack、断线回落，支持图片消息。
 
+<div align="center">
+  <img src="docs/images/screens/05-messages.jpg" width="220" alt="消息与私信">
+</div>
+
 ### 创作与分享
 
 - **发布**——图文支持多段文字与图片混排，视频支持选封面与简介；标题必填、40 字以内。
 - **评论**——图文详情内联滚动，视频浮层可拖拽；支持楼层回复。
 - **分享海报**——一句话 + 封面 + 二维码，在 App 内先看清大图再保存到相册。
 
+<div align="center">
+  <img src="docs/images/screens/01-publish.jpg" width="220" alt="发布入口">
+</div>
+
 ### 体验细节
 
 冷启动开屏、首启协议闸门、相册权限引导、图片放大镜、选圈缓存、视频封面防跳变、更新提示频控——这些不显眼的地方都做了处理。
+
+<div align="center">
+  <img src="docs/images/screens/06-profile.jpg" width="220" alt="个人中心">
+</div>
 
 ### 海报效果
 
